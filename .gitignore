@@ -1,0 +1,8 @@
+# Secrets / local config
+.env
+
+# Local outputs / personal data
+structured2/data/
+**/__pycache__/
+*.pyc
+

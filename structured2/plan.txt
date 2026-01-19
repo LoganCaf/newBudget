@@ -1,0 +1,25 @@
+different codes get transactions and ballance data from websites ans add them to csv
+another code reads csvs and adds to sql
+something then needs to update any values that are held in sql
+-- ensure transactions are in proper categories and owned by proper people
+-- calc actual and predicted account sum per person
+-- calc category data
+DONE
+(website should jull pull straight sql)
+
+
+cats has owner
+transactions have cats (has account but only for distiguish not to tie to person)
+account has owner
+
+
+im thinking dont touch anything older than 1,1,2024 and start from their with new system
+
+
+left to do:
+backup wordpress
+move older stuff to new table (if names overlap)
+create the new stuff
+move old stuff back in
+
+(need to get all the way to jan first (1 thing only grabs last 60 days))
